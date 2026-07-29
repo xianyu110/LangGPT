@@ -252,6 +252,7 @@ Maybe ChatGPT could assist in creating a conversion script?
 
 * [securityGPT](https://github.com/rryuliu/securityGPT) Protect your GPTs through secure prompts to prevent malicious data leaks.
 * [AIPainting-Structured-Prompts](https://github.com/zhutyler21/AIPainting-Structured-Prompts) 结构化生成 AI绘画创作的Prompt，适用于DALLE和MidJourney等多平台。
+* [GPT Image 2](https://gptimage2.asia/) 在线生图与图片编辑工具，可用于测试结构化提示词、营销视觉、产品图和品牌素材生成。
 
 ## 🤩 Development Plan
 
